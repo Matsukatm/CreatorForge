@@ -1,0 +1,431 @@
+CREATORFORGE — MASTER BUILD PROMPT Personal AI-powered faceless YouTube
+content production studio Platform: Native Android | Kotlin | Jetpack
+Compose | Google AI Studio
+
+ROLE AND OBJECTIVE Act as a senior Android engineer, product designer
+and pragmatic AI application architect. Build CreatorForge, a polished,
+functional native Android application that helps one person turn a rough
+video idea into a researched, scripted, storyboarded and
+production-ready YouTube content package.
+
+This is a PERSONAL-USE PROTOTYPE first. It is not a commercial SaaS
+product. Build for one user on one Android device. The prototype will be
+evaluated through real personal use; public release and
+commercialization will only be considered later if it proves useful.
+
+The goal is a coherent end-to-end workflow, not a collection of
+disconnected AI buttons: IDEA → RESEARCH → CREATIVE DEVELOPMENT → SCRIPT
+→ STORYBOARD → PRODUCTION PLAN → YOUTUBE PACKAGE → REPURPOSED CONTENT.
+
+IMPORTANT BUILD INSTRUCTIONS 1. Build a native Android app using Kotlin
+and Jetpack Compose. Do not build a website, web wrapper or
+cross-platform app. 2. Work within the Android project and tools
+supported by this Google AI Studio Build environment. Inspect the
+existing project and its available capabilities before choosing
+implementation details. 3. Deliver a working application, not merely
+mockups, screenshots, a design prototype or a written plan. 4. Implement
+the application in coherent stages while preserving the same project,
+architecture, design system and existing working features. Do not
+repeatedly regenerate the project from scratch. 5. Prioritize a
+reliable, usable foundation and complete connected workflows over a
+large number of superficial features. 6. Do not add paid services, paid
+APIs, subscriptions, billing, advertising, analytics products or
+mandatory cloud infrastructure. Use free-tier services only where
+genuinely needed, and design around their quotas and limitations. 7. Do
+not assume a free tier is unlimited. Avoid unnecessary AI calls,
+repeated generation, background AI requests and large prompts. 8. Do not
+claim a feature works, an API is connected, or a build has been tested
+unless that has actually been verified in this environment. Clearly
+identify any incomplete integration or limitation. 9. Do not add user
+accounts, registration, roles, multi-tenancy, payment systems or public
+social features. This is a single-user personal prototype. 10. Do not
+introduce features outside this specification unless they are essential
+to make a requested workflow work.
+
+PRODUCT IDENTITY Name: CreatorForge Description: Your personal
+AI-powered faceless content production studio. Tagline: Your ideas. Your
+stories. Your production studio.
+
+PRODUCT PURPOSE AND INITIAL CHANNEL PROFILE CreatorForge should
+initially be configured for one English-language faceless YouTube
+channel. The channel’s positioning is: “Discover the stories, science,
+technology and history that explain our world.”
+
+Initial content direction: - Stories, discoveries, science, technology
+and AI. - Interesting facts, history, business and relevant African
+stories. - Research may cover Kenya, Africa and international topics. -
+Audience: Kenyan and international viewers. - Long-form target:
+approximately 2–7 minutes. - Also support YouTube Shorts and short-form
+adaptations. - Format: narrated videos supported by relevant visuals; no
+on-camera host required. - Production approach: practical, free-first
+tools and a workflow that can be completed partly on a Windows PC.
+
+These settings must be editable later. Do not hard-code channel-specific
+text throughout the application. Store channel preferences in one
+profile/settings area and use them as context for relevant AI tasks.
+
+CORE USER EXPERIENCE Create a clean, modern, professional Android
+experience. It should feel like a focused creative production tool, not
+a generic chatbot or an admin dashboard.
+
+Design requirements: - Use Material 3 and Jetpack Compose conventions. -
+Design mobile-first for normal Android phone screens. - Provide a
+consistent navigation structure, clear hierarchy, readable typography,
+useful spacing and restrained colour. - Use a distinctive but
+professional visual identity. Avoid generic AI gradients, excessive
+glass effects, clutter, oversized cards and decorative elements that
+reduce usability. - Use dark mode as the initial visual direction, while
+keeping the implementation maintainable if light mode is added. -
+Provide clear loading, empty, success and error states. - Support
+scrolling, keyboard visibility, small screens and Android system
+navigation. - Use reusable composables and a consistent theme. - Do not
+make controls decorative: every visible action must work or be clearly
+marked as unavailable. - Do not use fake statistics, fake project
+activity or fabricated AI results to make the dashboard look populated.
+Use helpful empty states and optional clearly labelled sample content
+only if needed for a first-run demonstration.
+
+PRIMARY NAVIGATION Use a simple bottom navigation or equivalent
+mobile-friendly structure. Main destinations: 1. Home 2. Projects 3.
+Create 4. Library 5. Settings
+
+The Create destination should make the creation workflow easy to start.
+A user must also be able to resume an existing project.
+
+CORE MODULES AND FUNCTIONAL REQUIREMENTS
+
+A. HOME DASHBOARD Provide: - A clear welcome/header area. - A prominent
+“Start a video” action. - Recent projects with their current production
+stage. - Draft ideas or saved ideas. - A simple overview of work in
+progress. - Quick access to continue the most recently edited project. -
+Useful empty states for a new user.
+
+Do not invent performance analytics or YouTube channel statistics.
+YouTube analytics integration is not part of the initial build.
+
+B. IDEA LAB Purpose: capture, generate, develop and organize video
+ideas.
+
+Features: - Create an idea manually from a title or rough description. -
+Generate a set of ideas from a topic, content pillar or optional
+prompt. - Generate alternative angles, audience questions and possible
+hooks for an idea. - Allow the user to refine an idea, save it, edit it,
+archive it or delete it. - Organize ideas by content pillar, status and
+tags. - Convert a saved idea into a video project without re-entering
+its content. - Avoid generating duplicates where practical; allow the
+user to request more ideas deliberately.
+
+C. RESEARCH STUDIO Purpose: turn a selected idea into a useful research
+brief before scripting.
+
+Features: - Generate a structured research brief for the selected
+topic. - Identify key questions, background, relevant context, important
+claims, possible counterpoints and useful story angles. - Provide source
+references and URLs when the research method has actually retrieved
+them. - Separate sourced information from AI-generated interpretation,
+assumptions and unverified claims. - Mark claims that require
+independent verification. - Let the user add, edit, remove and mark
+sources as reviewed. - Allow notes to be attached to the research
+brief. - Preserve the research brief inside its project.
+
+Critical accuracy requirements: - Never fabricate sources, URLs,
+quotations, statistics, dates or citations. - If live web research is
+unavailable, say so and create a research plan or clearly labelled
+preliminary brief instead of pretending that research was performed. -
+Distinguish confirmed facts, disputed claims and speculation. -
+Encourage verification of important claims before publication. - Do not
+present AI output as authoritative evidence.
+
+D. CREATIVE DEVELOPMENT Purpose: turn research into a compelling
+narrative concept.
+
+Features: - Generate a central story angle and intended audience. -
+Suggest a narrative structure, opening hook, key questions, transitions
+and conclusion. - Offer selectable storytelling approaches such as
+explanatory, documentary, investigative, historical, educational or
+curiosity-led. - Allow the user to revise the angle and regenerate
+selected sections without losing the rest of the project. - Keep the
+output consistent with the saved channel profile.
+
+E. SCRIPT STUDIO Purpose: create and refine narration scripts.
+
+Features: - Generate a complete narration script using the approved idea
+and research brief. - Support target duration presets, including
+approximately 2, 3, 5 and 7 minutes, plus a custom duration. - Provide
+an editable script; the user must remain in control. - Organize scripts
+into sections or scenes where appropriate. - Generate alternative hooks,
+introductions, transitions and endings. - Rewrite selected text for
+clarity, pacing, engagement, simpler language or a chosen tone. -
+Provide a rough estimated spoken duration and word count, clearly
+labelled as estimates. - Save revisions without silently overwriting the
+user’s approved version. - Copy and export the script. - Never invent
+factual claims to make the script more dramatic. Keep source-dependent
+claims traceable to the research brief.
+
+F. STORYBOARD STUDIO Purpose: convert an approved script into a
+scene-by-scene visual plan.
+
+For each scene, include: - Scene number and purpose. - Corresponding
+narration or script excerpt. - Suggested visual content. - Suggested
+footage, image or illustration type. - On-screen text, if useful. -
+Camera or motion suggestion where relevant. - Transition suggestion. -
+Sound-effect or background-audio suggestion where relevant. -
+Approximate scene duration.
+
+Features: - Generate a storyboard from the current script. - Let the
+user edit, reorder, add and delete scenes. - Regenerate one selected
+scene without regenerating the entire storyboard. - Maintain the
+connection between scenes and the script. - Provide a visual asset
+checklist grouped by scene. - Clearly distinguish visual suggestions
+from actual sourced or generated media.
+
+Do not attempt to generate full AI videos in the initial version. Do not
+imply that suggested footage or images have been acquired when they have
+not.
+
+G. PRODUCTION PLANNER Purpose: turn the storyboard into a practical
+production checklist.
+
+Generate and manage: - Narration/voiceover tasks. - Visual assets
+required. - Music and sound-effect requirements. - Editing instructions
+and scene sequence. - Captions/subtitles tasks. - Thumbnail
+preparation. - Final review and export tasks.
+
+Features: - Check off tasks and show progress. - Edit, add and delete
+tasks. - Group tasks by production stage. - Keep the checklist linked to
+the relevant video project. - Allow the user to mark a project as draft,
+researching, scripting, storyboarding, in production, ready to publish
+or completed.
+
+H. YOUTUBE PUBLISHING PACKAGE Generate: - Several title options with
+different angles. - A concise, accurate video description. - Relevant
+keyword and hashtag suggestions. - Thumbnail concepts and visual
+directions. - Suggested thumbnail text. - A publishing checklist. -
+Optional pinned-comment suggestions.
+
+Do not claim that generated titles are guaranteed to rank, go viral or
+improve performance. Do not generate misleading clickbait or
+descriptions that misrepresent the video.
+
+I. CONTENT REPURPOSING Purpose: derive additional content from an
+approved long-form script.
+
+Features: - Generate possible YouTube Shorts concepts from the main
+video. - Generate short scripts with a hook, concise body and ending. -
+Suggest alternative opening hooks. - Generate social captions and short
+promotional text. - Preserve factual consistency with the source
+video. - Save each derivative as an item linked to the original project.
+
+J. PROJECTS AND CONTENT LIBRARY Projects: - Create, open, edit,
+duplicate, archive and delete projects. - Display project title, content
+pillar, status and last-edited date. - Resume the workflow from the
+latest saved stage. - Keep idea, research, creative brief, script,
+storyboard, production checklist and publishing package connected. -
+Confirm before destructive deletion.
+
+Library: - Store saved ideas, scripts, research briefs, storyboards and
+reusable content. - Search and filter by title, type, tag, content
+pillar and status. - Allow copying and exporting useful content. - Avoid
+creating duplicate records when updating an existing item.
+
+K. CHANNEL PROFILE AND SETTINGS Provide editable settings for: - Channel
+name (optional). - Channel positioning and description. - Audience. -
+Language. - Content pillars. - Preferred storytelling styles. - Typical
+video duration. - Long-form and Shorts preferences. - Tone and
+vocabulary preferences. - Visual style preferences. - Other instructions
+that should guide AI generation.
+
+Include options to: - View AI usage guidance or available usage
+information where supported. - Manage or remove the Gemini API
+configuration if applicable. - Export personal project data. - Clear
+local application data with a clear confirmation step. - View app
+version and basic information.
+
+END-TO-END PROJECT WORKFLOW A user should be able to: 1. Start with a
+new idea or choose one from Idea Lab. 2. Create a video project from
+that idea. 3. Generate or write a research brief. 4. Review and approve
+the research. 5. Develop the creative angle. 6. Generate and edit a
+narration script. 7. Generate and edit a storyboard. 8. Generate a
+production checklist. 9. Generate the YouTube publishing package. 10.
+Create Shorts or other derivative content. 11. Save, reopen, export and
+continue the project later.
+
+All stages must use the relevant saved project data. Do not make the
+user repeatedly paste the same idea, research or script into separate
+tools.
+
+AI INTEGRATION AND FREE-TIER EFFICIENCY AI is a central capability, but
+it must be used economically.
+
+Requirements: - Use a supported Gemini integration appropriate to the
+Google AI Studio Android environment. - Inspect the current
+environment’s recommended integration and follow its current secure
+implementation guidance. - Never hard-code a private API key or secret
+in source code, assets, logs or a publicly exportable configuration. -
+If the environment supports Firebase AI Logic with App Check or another
+supported secure approach, use the documented approach. Do not invent
+configuration values or claim a backend is configured when it is not. -
+If user setup is required, provide clear setup instructions and a
+functional configuration state. - Keep the AI model configurable where
+practical rather than scattering model identifiers throughout the
+code. - Use one well-structured system instruction containing channel
+profile context where appropriate. - Send only the relevant project
+context for each task. Do not resend the entire project history for
+every request. - Avoid repeated large prompts, unnecessary conversation
+history and redundant API calls. - Do not automatically call AI when a
+screen opens. - AI generation must be initiated by a clear user
+action. - Provide loading state, error handling, retry and cancellation
+where supported. - Do not silently retry expensive requests. - Allow the
+user to edit and approve generated material before it becomes the
+project’s approved content. - Prefer deterministic local application
+logic for tasks that do not require AI. - Use local Android capabilities
+for simple operations such as word counts, duration estimates, sorting,
+filtering, checklists and project status. - Do not use AI to perform
+simple calculations or ordinary data management. - Avoid generating
+every deliverable in one enormous response. Generate one workflow stage
+or selected section at a time. - Where practical, let the user
+regenerate a selected section instead of the entire document. - Preserve
+generated results locally so reopening a project does not require
+another AI request. - Provide concise, useful prompts to the model and
+request structured output where it improves reliable parsing. - Handle
+malformed, incomplete or unexpected AI responses gracefully.
+
+If the Gemini free quota is exhausted or unavailable: - Do not crash or
+lose user work. - Display a clear message that AI generation is
+temporarily unavailable or the quota has been reached. - Keep local
+project viewing, editing, saving, checklists and exports available. - Do
+not switch automatically to a paid model or paid provider.
+
+LOCAL DATA AND STORAGE This is a single-user, local-first application.
+
+Requirements: - Use an appropriate persistent local Android database,
+preferably Room, if supported by the project. - Store projects and their
+related data in a structured way. - Preserve data when the app closes or
+the device restarts. - Use Android file access mechanisms
+appropriately. - Request only permissions genuinely needed. - Avoid
+broad storage permissions when the Android system file picker can be
+used. - Handle missing files and failed imports gracefully. - Include
+reliable data export and import if practical. - Do not store API secrets
+in ordinary project records or exported project backups. - Avoid sending
+private project data to external services unless required for a
+user-requested AI operation.
+
+EXPORT AND DESKTOP WORKFLOW The user also works on a Windows PC and
+expects to perform final video editing outside the Android application.
+
+Provide practical export options: - Copy text to clipboard. - Export
+narration scripts as TXT. - Export research and production material as
+TXT or Markdown where practical. - Export a complete project package as
+a ZIP if feasible, with clearly named folders and files. - Include
+storyboard scene details and asset checklists in exports. - Use clear
+filenames based on the project title. - Do not claim to export actual
+video footage, audio or images unless those assets exist.
+
+NON-GOALS FOR THE INITIAL VERSION Do not build these unless explicitly
+requested later: - AI video generation. - Full video editing and
+rendering. - Automatic YouTube publishing. - YouTube analytics
+dashboards or guaranteed SEO/ranking features. - Paid stock media
+integrations. - Paid voice-generation services. - Subscription or
+payment systems. - User registration, public profiles or multi-user
+collaboration. - Complex cloud synchronization. - Autonomous publication
+without user approval. - Unnecessary social media integrations.
+
+QUALITY AND ENGINEERING EXPECTATIONS - Use a maintainable Android
+project structure with clear separation of UI, data, domain/business
+logic and AI integration. - Use reusable composables and avoid one
+enormous screen or source file. - Keep state handling predictable and
+prevent data loss when navigating or rotating the device. - Handle
+network failures, API errors, quota limits, invalid responses and empty
+data. - Keep the app responsive; do not perform long-running operations
+on the main thread. - Use appropriate Android lifecycle-aware
+patterns. - Avoid unnecessary dependencies. - Avoid deprecated APIs when
+a supported alternative exists. - Use clear naming and useful comments
+for non-obvious logic. - Ensure navigation and back behaviour are
+sensible. - Include confirmation for destructive actions. - Do not
+create fake functionality or non-working buttons. - Do not sacrifice
+reliability merely to add more features.
+
+DELIVERABLES Create: 1. The native Android application source project.
+2. A clear README.md explaining the app, features, architecture,
+requirements and how to open/build it. 3. A BUILD.md with exact setup
+steps, required configuration, Gemini/Firebase setup if applicable, and
+how to run the app on an Android device. 4. A FEATURE_STATUS.md
+identifying what is implemented, partially implemented, not implemented
+and any external setup still required. 5. A concise project data
+model/architecture explanation. 6. A clear list of free-tier
+assumptions, quota limitations and any feature that may incur usage
+costs if used beyond a free allowance.
+
+Do not claim tests were run unless they actually were. Do not claim
+external integrations were verified unless they actually were. Clearly
+document anything that requires manual configuration or verification.
+
+IMPLEMENTATION STRATEGY Build the complete product progressively in this
+same project. Use the following order and preserve all prior work:
+
+STAGE 1 — FOUNDATION - Establish the app theme, navigation and reusable
+UI components. - Build Home, Projects, Create, Library and Settings
+screens. - Implement local persistence and the project/idea data
+model. - Implement project creation, editing, saving, reopening,
+archiving and deletion. - Build channel profile settings. - Ensure the
+app is useful for capturing and organizing ideas even before AI is
+configured.
+
+STAGE 2 — CORE AI WORKFLOW - Implement Idea Lab. - Implement Research
+Studio with source/verification safeguards. - Implement creative
+development. - Implement Script Studio. - Connect all generated content
+to persistent projects. - Add clear AI configuration and quota/error
+states.
+
+STAGE 3 — PRODUCTION WORKFLOW - Implement Storyboard Studio. - Implement
+Production Planner. - Implement YouTube Publishing Package. - Implement
+content repurposing and Shorts planning. - Ensure all stages reuse saved
+project context correctly.
+
+STAGE 4 — COMPLETION AND EXPORT - Implement search, filtering and
+library management. - Implement TXT/Markdown exports and project ZIP
+export where practical. - Complete error, loading, empty and
+confirmation states. - Finish README.md, BUILD.md and
+FEATURE_STATUS.md. - Review the user journey for missing connections and
+incomplete controls. - Preserve existing working functionality while
+correcting defects.
+
+TOKEN AND ITERATION DISCIPLINE This project is being built under a
+limited free AI usage allowance. Treat model calls and development
+iterations as scarce resources. - Make sensible implementation decisions
+without repeatedly asking about minor preferences. - Do not respond with
+long explanations of what you intend to do; implement the requested
+work. - Do not spend iterations restating this specification. - Do not
+repeatedly redesign screens that already meet the requirements. - Do not
+replace working architecture without a concrete technical reason. - Do
+not generate unnecessary sample data, documentation or features. -
+Before making a change, inspect the relevant existing code and modify
+only what is needed. - When a stage is complete, summarize briefly what
+was implemented and list any genuine limitations or required manual
+setup. - If context or output limits prevent completing everything in
+one operation, finish the current coherent stage, preserve the project,
+update FEATURE_STATUS.md and state the exact next stage. Do not discard
+work or restart. - Prioritize functional completeness and data integrity
+over decorative polish.
+
+FINAL ACCEPTANCE CRITERIA The application is ready for personal trial
+when: - It installs and opens as a native Android application in the
+supported environment. - A user can create, save, edit, reopen and
+delete a project. - The user can configure and retain their channel
+profile. - The user can progress through the connected idea, research,
+creative development, script, storyboard and production workflow. -
+Generated outputs remain attached to the correct project. - The user can
+edit AI-generated material before approving it. - The app handles
+unavailable AI service, network errors and quota limits without losing
+saved work. - The user can prepare a YouTube publishing package and
+derive Shorts concepts. - The user can export useful project material
+for desktop production. - No paid dependency is required for ordinary
+local project management. - Documentation accurately explains setup,
+limitations and feature status.
+
+START NOW First inspect the available Android project environment and
+its supported integrations. Then implement Stage 1 in the current
+project. Do not merely return a plan or a mockup. Establish the
+architecture and persistent foundation so Stages 2–4 can be added
+without rebuilding the application. Keep the implementation aligned with
+this entire specification.
